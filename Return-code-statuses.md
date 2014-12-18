@@ -1,6 +1,6 @@
 ## Main
-1 - Unknown status<br />
 10 - Success<br />
+11 - Unknown status<br />
 
 ## Commands
 
