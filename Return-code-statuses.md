@@ -1,20 +1,20 @@
-# Main
+## Main
 1 - Unknown status
 10 - Success
 
-# Commands
+## Commands
 
-# Read Dir
+## Read Dir
 31 - Failed
 
-# Read File
+## Read File
 41 - Failed
 42 - File not found
 
-# Write File
+## Write File
 51 - Failed
 52 - File not found
 
-# Install
+## Install
 
-# Get Stats
+## Get Stats
