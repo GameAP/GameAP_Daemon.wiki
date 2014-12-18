@@ -1,5 +1,5 @@
 ## Main
-1 - Unknown status
+1 - Unknown status<br />
 10 - Success
 
 ## Commands
