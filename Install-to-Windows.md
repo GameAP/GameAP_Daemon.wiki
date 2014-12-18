@@ -5,5 +5,5 @@ sc create "GameAP Daemon" binpath= C:\servers\daemon.exe
 ```
 * Open TCP port 
 ```
-netsh advfirewall firewall add rule name=ftp dir=in action=allow protocol=TCP localport=31707
+netsh advfirewall firewall add rule name=GDaemon dir=in action=allow protocol=TCP localport=31707
 ```
