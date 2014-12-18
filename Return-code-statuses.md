@@ -1,19 +1,19 @@
 ## Main
 1 - Unknown status<br />
-10 - Success
+10 - Success<br />
 
 ## Commands
 
 ## Read Dir
-31 - Failed
+31 - Failed<br />
 
 ## Read File
-41 - Failed
-42 - File not found
+41 - Failed<br />
+42 - File not found<br />
 
 ## Write File
-51 - Failed
-52 - File not found
+51 - Failed<br />
+52 - File not found<br />
 
 ## Install
 
