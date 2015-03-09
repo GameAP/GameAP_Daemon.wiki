@@ -1,7 +1,7 @@
 * Copy daemon.exe to C:\servers or other path.
 * Open cmd.exe and execute command:
 ```
-sc create "GameAP Daemon" binpath= C:\servers\daemon.exe
+sc create "GameAP Daemon" start= auto binpath= C:\servers\daemon.exe
 ```
 * Open TCP port 
 ```
